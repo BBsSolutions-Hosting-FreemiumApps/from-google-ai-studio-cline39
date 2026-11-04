@@ -1,0 +1,6 @@
+{
+  "name": "AI Lead Engine",
+  "description": "Verander je bestaande website in een automatische AI-offertemachine met live prijsberekening, foto-uploads en leadverificatie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
